@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Invitation</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #fffafc;
+    color: #333;
+}
+
+/* NAV */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    color: #c2185b;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* SECTIONS */
+section {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 90px 20px;
+}
+
+/* CARD */
+.card {
+    max-width: 700px;
+    width: 100%;
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.15);
+}
+
+/* HERO */
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+    color: #c2185b;
+    margin: 0;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+/* TITLES */
+h2 {
+    color: #c2185b;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+.small {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.highlight {
+    color: #c2185b;
+    font-weight: 600;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background: #eee;
+    margin: 15px 0;
+}
+
+.date {
+    font-weight: 600;
+}
+
+/* SECTION THEMES */
+.mehendi { background: linear-gradient(135deg, #ffe3ec, #eafff3); }
+.nikah { background: #f7f7f7; }
+.valima { background: linear-gradient(135deg, #fff1dc, #ffe9f3); }
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#mehendi">Mehendi</a>
+    <a href="#nikah">Nikah</a>
+    <a href="#valima">Valima</a>
+</nav>
+
+<!-- HERO -->
+<section id="home">
+<div class="card hero">
+    <h1>Jaheeth & Nikkath</h1>
+    <p>Wedding Invitation</p>
+    <hr>
+    <p class="small">
+        بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ<br><br>
+        With hearts full of gratitude to Allah (SWT),<br>
+        we invite you to join our wedding celebrations.
+    </p>
+</div>
+</section>
+
+<!-- MEHENDI -->
+<section id="mehendi" class="mehendi">
+<div class="card">
+    <h2>🌸 Mehendi Night</h2>
+
+    <p class="small">
+        Join us for an evening filled with colors, laughter, music, and Mehendi celebration.
+    </p>
+
+    <hr>
+
+    <p><span class="highlight">Jaheeth Ahamed</span> & <span class="highlight">Nikkath Kulsoom</span></p>
+
+    <hr>
+
+    <p class="date">📅 Saturday, 11 July 2026</p>
+    <p>🕖 7:00 PM onwards</p>
+    <p>📍 V.V. Arumuga Chettiyar Mahal, Villupuram</p>
+
+    <hr>
+
+    <p class="small">✨ Dress Code: Colorful Traditional Attire</p>
+</div>
+</section>
+
+<!-- NIKAH -->
+<section id="nikah" class="nikah">
+<div class="card">
+    <h2>🕌 Nikah Ceremony</h2>
+
+    <p class="small">
+        "Our Lord, grant us from among our spouses comfort to our eyes..." (Qur'an 25:74)
+    </p>
+
+    <hr>
+
+    <p class="small">
+        With the blessings of Allah (SWT), we cordially invite you to our Nikah ceremony.
+    </p>
+
+    <p><span class="highlight">Jaheeth Ahamed</span> & <span class="highlight">Nikkath Kulsoom</span></p>
+
+    <hr>
+
+    <p class="date">📅 Sunday, 12 July 2026</p>
+    <p>🕚 11:00 AM</p>
+    <p>📍 V.V. Arumuga Chettiyar Mahal, Villupuram</p>
+
+    <hr>
+
+    <p class="small">Your duas are our greatest blessing.</p>
+</div>
+</section>
+
+<!-- VALIMA -->
+<section id="valima" class="valima">
+<div class="card">
+    <h2>💍 Valima</h2>
+
+    <p class="small">
+        "Two Hearts • One Soul • A Lifetime of Duas"
+    </p>
+
+    <hr>
+
+    <p><span class="highlight">Jaheeth Ahamed</span> & <span class="highlight">Nikkath Kulsoom</span></p>
+
+    <hr>
+
+    <p class="date">📅 Wednesday, 15 July 2026</p>
+    <p>🕛 12:00 PM</p>
+    <p>📍 Yes Yes Mahal, Namakkal</p>
+
+    <hr>
+
+    <p class="small">
+        Your presence, prayers, and blessings complete our happiness.
+    </p>
+</div>
+</section>
+
+</body>
+</html>
